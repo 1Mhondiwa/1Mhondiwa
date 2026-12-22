@@ -6,7 +6,7 @@ Full-stack software engineer, working worldwide. I design, build and ship comple
 
 ## Selected work
 
-Recorded in the real products, with demo data.
+A few examples. Yours can be something completely different.
 
 <a href="https://www.tapiwanashe.dev/work/ordwa">
   <picture>
@@ -17,13 +17,21 @@ Recorded in the real products, with demo data.
   </picture>
 </a>
 
+<sub>01 / 2026</sub>
+
 ### Ordwa
 
-The business system for traders who sell on WhatsApp. A pasted message becomes a priced order, with stock, invoicing, payment and delivery behind it.
+**The business system for traders who sell on WhatsApp.**
 
-<sub>Go · Next.js · TypeScript · PostgreSQL</sub>
+A pasted WhatsApp message or an online store order becomes one real order. Ordwa then handles stock, invoicing, payment and delivery from a single dashboard.
 
-[Case study](https://www.tapiwanashe.dev/work/ordwa) · [Live site](https://ordwa.co.za)
+- AI turns chat messages into priced orders
+- Stock, quotes, invoices, returns and credit notes
+- Read-only AI assistant and offline-ready PWA
+
+`Next.js 16` `TypeScript` `Go` `Fiber` `PostgreSQL` `Supabase`
+
+[Read case study →](https://www.tapiwanashe.dev/work/ordwa) · [Live site ↗](https://ordwa.co.za)
 
 <br>
 
@@ -36,13 +44,21 @@ The business system for traders who sell on WhatsApp. A pasted message becomes a
   </picture>
 </a>
 
+<sub>02 / 2025</sub>
+
 ### CV Connect
 
-Freelancers and companies, matched by CV. A hiring platform across web and mobile, with CV parsing, real-time messaging and video interviews. All of the code is open.
+**Freelancers and companies, matched by CV.**
 
-<sub>React · React Native · Node.js · Express · PostgreSQL · Socket.io</sub>
+A hiring platform across web and mobile: CV parsing, freelancer search, real-time messaging, interviews by video call and contract tracking.
 
-Read the code: [Web](https://github.com/1Mhondiwa/cv-connect-frontend) · [API](https://github.com/1Mhondiwa/cv-connect-backend) · [Mobile](https://github.com/1Mhondiwa/cv-connect-mobile)
+- Skills extracted from uploaded CVs
+- Socket.io messaging and WebRTC interviews
+- Open source: API, web and mobile apps
+
+`React 19` `React Native` `Node.js` `Express` `PostgreSQL` `Socket.io`
+
+[API ↗](https://github.com/1Mhondiwa/cv-connect-backend) · [Web ↗](https://github.com/1Mhondiwa/cv-connect-frontend) · [Mobile ↗](https://github.com/1Mhondiwa/cv-connect-mobile)
 
 <br>
 
@@ -55,13 +71,21 @@ Read the code: [Web](https://github.com/1Mhondiwa/cv-connect-frontend) · [API](
   </picture>
 </a>
 
+<sub>03 / 2026</sub>
+
 ### Baby Pulse
 
-A baby's whole day, live on every caregiver's phone. It logs offline and syncs when the signal returns.
+**A baby's whole day, live on every caregiver's phone.**
 
-<sub>Next.js · TypeScript · Supabase · PostgreSQL</sub>
+Nannies log feeds, sleep, nappies and medication. Parents see each entry the moment it happens, wherever they are.
 
-[Case study](https://www.tapiwanashe.dev/work/baby-pulse) · [Live site](https://babypulse.co.za)
+- Real-time timeline shared across the family
+- Logs offline, syncs when the signal returns
+- Plain-language logging parsed by AI
+
+`Next.js 16` `TypeScript` `Supabase` `PostgreSQL` `Paddle` `PWA`
+
+[Read case study →](https://www.tapiwanashe.dev/work/baby-pulse) · [Live site ↗](https://babypulse.co.za)
 
 <br>
 
@@ -74,13 +98,20 @@ A baby's whole day, live on every caregiver's phone. It logs offline and syncs w
   </picture>
 </a>
 
+<sub>04 / 2026</sub>
+
 ### SmartMart
 
-A shop that keeps selling when the internet doesn't. Desktop tills, a store server, and one console for stock, staff, cash and reports. Co-built.
+**A shop that keeps selling when the internet doesn't.**
 
-<sub>Electron · React · TypeScript · Fastify · PostgreSQL</sub>
+Point of sale and store management for retail: desktop tills, a store server on the shop's own network, and one console for stock, staff, cash and reports. Co-built.
 
-[Case study](https://www.tapiwanashe.dev/work/smart-mart)
+- Tills sell offline and send every sale once reconnected
+- Prices, refunds and voids checked by the server
+
+`Electron` `React` `TypeScript` `Fastify` `PostgreSQL` `Drizzle`
+
+[Read case study →](https://www.tapiwanashe.dev/work/smart-mart)
 
 <br>
 
