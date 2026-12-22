@@ -58,7 +58,7 @@ A hiring platform across web and mobile. Freelancers upload a CV, companies ask 
 
 `React 19` `React Native` `Node.js` `Express` `PostgreSQL` `Socket.io`
 
-[Read case study →](https://www.tapiwanashe.dev/work/cv-connect) · [Live ↗](https://cv-connect-app.vercel.app) · [API ↗](https://github.com/1Mhondiwa/cv-connect-backend) · [Web ↗](https://github.com/1Mhondiwa/cv-connect-frontend) · [Mobile ↗](https://github.com/1Mhondiwa/cv-connect-mobile)
+[Read case study →](https://www.tapiwanashe.dev/work/cv-connect) · [Live site ↗](https://cv-connect-app.vercel.app) · [API ↗](https://github.com/1Mhondiwa/cv-connect-backend) · [Web ↗](https://github.com/1Mhondiwa/cv-connect-frontend) · [Mobile ↗](https://github.com/1Mhondiwa/cv-connect-mobile)
 
 <br>
 
