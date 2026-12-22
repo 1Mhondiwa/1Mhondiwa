@@ -40,7 +40,7 @@ A pasted WhatsApp message or an online store order becomes one real order. Ordwa
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/cv-connect-dark-still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/cv-connect-light-still.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/cv-connect-dark.webp">
-    <img src="assets/cv-connect-light.webp" width="100%" alt="A company requests a freelancer in CV Connect, reviews matches and sends a message">
+    <img src="assets/cv-connect-light.webp" width="100%" alt="CV Connect reads a CV, then a company compares recommendations, interviews a freelancer by video and sends a message">
   </picture>
 </a>
 
@@ -53,12 +53,12 @@ A pasted WhatsApp message or an online store order becomes one real order. Ordwa
 A hiring platform across web and mobile. Freelancers upload a CV, companies ask for talent, and staff match the two, through to the interview and the contract.
 
 - Skills extracted from uploaded CVs
-- Requests, interviews, hiring and contracts in one flow
+- Video interviews and live messages in the browser
 - Open source: API, web and mobile apps
 
 `React 19` `React Native` `Node.js` `Express` `PostgreSQL` `Socket.io`
 
-[Read case study →](https://www.tapiwanashe.dev/work/cv-connect) · [API ↗](https://github.com/1Mhondiwa/cv-connect-backend) · [Web ↗](https://github.com/1Mhondiwa/cv-connect-frontend) · [Mobile ↗](https://github.com/1Mhondiwa/cv-connect-mobile)
+[Read case study →](https://www.tapiwanashe.dev/work/cv-connect) · [Live ↗](https://cv-connect-app.vercel.app) · [API ↗](https://github.com/1Mhondiwa/cv-connect-backend) · [Web ↗](https://github.com/1Mhondiwa/cv-connect-frontend) · [Mobile ↗](https://github.com/1Mhondiwa/cv-connect-mobile)
 
 <br>
 
