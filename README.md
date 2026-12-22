@@ -27,22 +27,22 @@ The business system for traders who sell on WhatsApp. A pasted message becomes a
 
 <br>
 
-<a href="https://www.tapiwanashe.dev/work/springfield">
+<a href="https://github.com/1Mhondiwa/cv-connect-frontend">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/springfield-dark-still.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/springfield-light-still.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/springfield-dark.webp">
-    <img src="assets/springfield-light.webp" width="100%" alt="Springfield staff search students, review invoices and record a payment">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/cv-connect-dark-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cv-connect-light-still.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cv-connect-dark.webp">
+    <img src="assets/cv-connect-light.webp" width="100%" alt="A company requests a freelancer in CV Connect, reviews matches and sends a message">
   </picture>
 </a>
 
-### Springfield College
+### CV Connect
 
-One system to run a multi-campus college: admissions, finance, teaching and reporting, with each role seeing only what it should.
+Freelancers and companies, matched by CV. A hiring platform across web and mobile, with CV parsing, real-time messaging and video interviews. All of the code is open.
 
-<sub>Laravel · PHP · Next.js · MySQL</sub>
+<sub>React · React Native · Node.js · Express · PostgreSQL · Socket.io</sub>
 
-[Case study](https://www.tapiwanashe.dev/work/springfield)
+Read the code: [Web](https://github.com/1Mhondiwa/cv-connect-frontend) · [API](https://github.com/1Mhondiwa/cv-connect-backend) · [Mobile](https://github.com/1Mhondiwa/cv-connect-mobile)
 
 <br>
 
@@ -85,14 +85,6 @@ A shop that keeps selling when the internet doesn't. Desktop tills, a store serv
 <br>
 
 [See more work on my portfolio](https://www.tapiwanashe.dev/#projects)
-
-## Code you can read
-
-The products above live in private repositories. CV-Connect, a freelance hiring platform, is open:
-
-- [cv-connect-backend](https://github.com/1Mhondiwa/cv-connect-backend): Express and PostgreSQL API with CV parsing and real-time messaging
-- [cv-connect-frontend](https://github.com/1Mhondiwa/cv-connect-frontend): React web app for freelancers, companies and admins
-- [cv-connect-mobile](https://github.com/1Mhondiwa/cv-connect-mobile): React Native app with video interviews
 
 ## How I work
 
