@@ -1,10 +1,12 @@
 # Tapiwanashe Mhondiwa
 
-I build software that South African businesses run on, from WhatsApp ordering to college administration. I take products the whole way: design, code, deployment and support.
+Full-stack software engineer, working worldwide. I design, build and ship complete products: web apps, mobile apps, SaaS platforms, APIs and AI features. Bring me an idea, a broken system or a blank page.
 
 **[Portfolio](https://www.tapiwanashe.dev)** · **[LinkedIn](https://www.linkedin.com/in/tapiwanashe-mhondiwa-9ab976297)** · **[hello@tapiwanashe.dev](mailto:hello@tapiwanashe.dev)**
 
 ## Selected work
+
+A few examples. Yours can be something completely different.
 
 <table>
   <tr>
