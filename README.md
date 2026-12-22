@@ -51,9 +51,9 @@ These products live in private repositories. CV-Connect, a freelance hiring plat
 
 ## How I work
 
-- **Moved an API next to its database** and cut Ordwa's dashboard load from 6.5 seconds to 0.6
-- **Store money as whole cents**, so rounding errors have nowhere to start
-- **Enforce access on the server**, because hiding a button isn't security
+- **Keep the API next to the database.** Moving Ordwa's cut its dashboard load from 6.5 seconds to 0.6
+- **Store money as whole cents.** Rounding errors then have nowhere to start
+- **Enforce access on the server.** Hiding a button isn't security
 
 **Every day:** TypeScript, React, Next.js, Go, Laravel, PostgreSQL<br>
 **Also:** Node.js, React Native, Supabase, MySQL, C#, .NET
