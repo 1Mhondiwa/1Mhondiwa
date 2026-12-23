@@ -12,8 +12,10 @@ A few examples. Yours can be something completely different.
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/ordwa-dark-still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/ordwa-light-still.webp">
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/phone/ordwa-dark.webp">
+    <source media="(max-width: 767px)" srcset="assets/phone/ordwa-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/ordwa-dark.webp">
-    <img src="assets/ordwa-light.webp" width="100%" alt="A pasted WhatsApp message becomes a priced order in Ordwa, then an invoice">
+    <img src="assets/ordwa-light.webp" width="100%" alt="A pasted WhatsApp message becomes a priced order in Ordwa. Then a customer orders from a shop link on one iPhone, and the trader confirms it on another">
   </picture>
 </a>
 
@@ -39,6 +41,8 @@ A pasted WhatsApp message or an online store order becomes one real order. Ordwa
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/cv-connect-dark-still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/cv-connect-light-still.webp">
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/phone/cv-connect-dark.webp">
+    <source media="(max-width: 767px)" srcset="assets/phone/cv-connect-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/cv-connect-dark.webp">
     <img src="assets/cv-connect-light.webp" width="100%" alt="CV Connect reads a CV, then a company compares recommendations, interviews a freelancer by video and sends a message. Then the same interview from both sides: the company at a desk, the freelancer on a phone">
   </picture>
@@ -66,8 +70,10 @@ A hiring platform across web and mobile. Freelancers upload a CV, companies ask 
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/baby-pulse-dark-still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/baby-pulse-light-still.webp">
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/phone/baby-pulse-dark.webp">
+    <source media="(max-width: 767px)" srcset="assets/phone/baby-pulse-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/baby-pulse-dark.webp">
-    <img src="assets/baby-pulse-light.webp" width="100%" alt="Three phones in one family: a nanny logs a feed in Baby Pulse and both parents see it arrive">
+    <img src="assets/baby-pulse-light.webp" width="100%" alt="Three iPhones in one family: a nanny logs a feed in Baby Pulse and both parents see it arrive">
   </picture>
 </a>
 
@@ -93,6 +99,8 @@ Nannies log feeds, sleep, nappies and medication. Parents see each entry the mom
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/smart-mart-dark-still.webp">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/smart-mart-light-still.webp">
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/phone/smart-mart-dark.webp">
+    <source media="(max-width: 767px)" srcset="assets/phone/smart-mart-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/smart-mart-dark.webp">
     <img src="assets/smart-mart-light.webp" width="100%" alt="A cashier rings up a sale in SmartMart, then a manager checks sales, stock and the end of day">
   </picture>
